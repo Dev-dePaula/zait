@@ -60,7 +60,7 @@ const zaitAdminMenus = [
   ['links','Links de Pagamento', Icons.links], 
   ['api','API BAAS', Icons.api], 
   ['webhooks','Webhooks', Icons.webhooks], 
-  ['split','Split de Pagamentos', Icons.split]
+  
 ];
 
 const managerMenus = [
