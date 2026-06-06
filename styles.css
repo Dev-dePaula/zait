@@ -464,3 +464,36 @@ select.table-select {
 .receipt-card strong {
   color: #fff;
 }
+
+/* Correção: opções dos selects invisíveis em tema escuro */
+select,
+select.form-control,
+select.input,
+.form-select,
+.transfer-select,
+select.admin-select,
+select.operational-lock-select {
+  background-color: #111827 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  color-scheme: dark;
+}
+
+select option,
+select optgroup {
+  background-color: #111827 !important;
+  color: #ffffff !important;
+}
+
+select option:checked,
+select option:hover,
+select option:focus {
+  background-color: #06b6d4 !important;
+  color: #ffffff !important;
+}
+
+select:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
